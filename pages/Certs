@@ -1,0 +1,17 @@
+== Забелешки за клиентски ssl сертификати
+
+* http://www.gooze.eu/
+* http://en.wikipedia.org/wiki/Digital_signature
+* http://www.openoces.org/
+* http://ca.kibs.com.mk/
+* [[http://www.developer.com/java/web/article.php/3288571/Problems-with-Digital-Signing-of-Documents-in-Web-based-Systems.htm|Problems with Digital Signing of Documents in Web-based Systems]]
+
+Идеално… приватен клуч се генерира на хадверски уред (БСЕП). Од клучот се генерира CSR (Certificate Signing Request), кој го потпишува некоја институција (CA). Со тоа се добива сертификат кој се инсталира во browser или друг програм.
+
+Во Македонија за сега има две CA институции: КИБС и Т-Хоум.
+
+
+=== FAQ
+* Кои информации ги има еден Верба* сертификат?
+* смисли програмче за тестирање на таков
+* дали Firefox може да пристапи до БСЕП без Java/Active-X/итн. и да потпишува содржини (javascript api?)

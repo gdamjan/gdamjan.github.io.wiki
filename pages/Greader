@@ -1,0 +1,14 @@
+= Google Reader is dead =
+
+What we need is a web app that:
+* has a list of feeds
+* collects feeds directly or via [[http://superfeedr.com/|SuperFeedr]] (pubsubhub, xmpp)
+* can tag/share posts
+* generates its own atom for taged/shared posts
+* works offline
+* Mobile app
+* stores in CouchDB (and we automatically get a _changes feed)
+* pushes back to SuperFeedr?
+
+Schema for item data:
+http://superfeedr.com/documentation#json_schema

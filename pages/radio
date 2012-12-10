@@ -1,0 +1,62 @@
+== Софтвер
+
+* [[http://jackaudio.org/applications|Jack]]
+* [[http://www.aelius.com/njh/silentjack/|SilentJack]] is a silence/dead air detector
+* [[http://www.aelius.com/njh/rotter/|Rotter]] runs continuously, writing to a new file every hour
+* [[http://code.google.com/p/darkice/|Darkice]] for streaming
+* http://plugin.org.uk/timemachine/
+* http://home.gna.org/jackmixer/
+* http://idjc.sourceforge.net/
+* http://aras.sourceforge.net/
+
+
+== Player (clementine)
+
+Requirements:
+* плејлисти
+* queueing
+* library
+* last.fm
+* jack output
+
+
+== Идеално
+
+* storage сервер: zfs :), samba, netboot, 3-4 диска
+* stream сервер: input од миксета, streaming, silence детектор, архивер
+* операциски сервер: out према миксета, player, realtime, шпалта 
+** пoследниве два diskless? 
+** stream серверот боље да има некаков storage со backup музика
+
+
+== Кога би немало миксета
+
+* 4 аудио влеза (2 микрофони, 2 линиски)
+* 4 audio излеза (master, 3x monitor)
+* 2 екрани
+* backup?
+* радио предавател
+* студио
+
+http://home.gna.org/jackmixer/
+http://idjc.sourceforge.net/
+
+
+== FAQ
+
+* 32bit vs 64bit
+* Skype/mumble/voip/??? integration
+* remote access
+
+
+== Think about it
+
+Scrobbler proxy кое прима податоци од плеерот локално или друг во мрежата на радиото, а ги update-ува мета-информациите на стримот и last.fm account-от. Освен last.fm може да се update-ува и на libre.fm и на други сервиси. Едно pub/sub/hub програмче би требало да го направи ова.
+
+http://code.google.com/p/pylast/
+
+=== Airtime
+http://sourcefabric.org/en/airtime/
+
+=== Rivendal
+http://www.rivendellaudio.org/

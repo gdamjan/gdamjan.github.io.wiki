@@ -1,0 +1,97 @@
+This script is activated on:
+* on boot, I run the auto option so that it configures accordingly
+* on suspend to ram, I enable power-saving so that the suspend lasts more
+* on resume from ram or disk, I run the auto option
+* on AC acpi events, see below
+
+{{{#!sh
+#!/bin/sh
+# A script to enable laptop power saving features
+# http://crunchbanglinux.org/forums/topic/11954
+
+# List of modules to unload, space separated. Edit depending on your hardware and preferences.
+modlist="nsc_ircc uhci_hcd"
+# Bus list for runtime pm. Probably shouldn't touch this.
+buslist="pci i2c"
+
+case "$1" in
+    true|on)
+    # Enable some power saving settings while on battery
+       # Enable laptop mode
+        echo 5 > /proc/sys/vm/laptop_mode
+       # Less VM disk activity. Suggested by powertop
+        echo 1500 > /proc/sys/vm/dirty_writeback_centisecs
+       # Intel power saving
+        echo Y > /sys/module/snd_hda_intel/parameters/power_save_controller
+        echo 1 > /sys/module/snd_hda_intel/parameters/power_save
+       # Set backlight brightness to 50%
+        echo 4 > /sys/class/backlight/acpi_video0/brightness
+       # USB powersaving
+        for i in /sys/bus/usb/devices/*/power/autosuspend; do
+            echo 1 > $i
+        done
+       # SATA power saving
+        for i in /sys/class/scsi_host/host*/link_power_management_policy; do
+            echo min_power > $i
+        done
+       # Disable hardware modules to save power
+        for mod in $modlist; do
+            grep $mod /proc/modules >/dev/null || continue
+            modprobe -q -r $mod 2>/dev/null
+        done
+       # Enable runtime power management. Suggested by powertop.
+        for bus in $buslist; do
+            for i in /sys/bus/$bus/devices/*/power/control; do
+                echo auto > $i
+            done
+        done
+    ;;
+    false|off)
+       #Return settings to default on AC power
+        echo 0 > /proc/sys/vm/laptop_mode
+        echo 500 > /proc/sys/vm/dirty_writeback_centisecs
+        echo N > /sys/module/snd_hda_intel/parameters/power_save_controller
+        echo 0 > /sys/module/snd_hda_intel/parameters/power_save
+        echo 7 > /sys/class/backlight/acpi_video0/brightness
+        for i in /sys/bus/usb/devices/*/power/autosuspend; do
+            echo 5 > $i
+        done
+        for i in /sys/class/scsi_host/host*/link_power_management_policy
+            do echo max_performance > $i
+        done
+        for mod in $modlist; do
+            modprobe -q $mod 2>/dev/null
+        done
+        for bus in $buslist; do
+            for i in /sys/bus/$bus/devices/*/power/control; do
+                echo on > $i
+            done
+        done
+    ;;
+    auto)
+        ON_AC=`</sys/class/power_supply/AC/online`
+        [ "$ON_AC" -eq 1 ] && $0 off || $0 on
+    ;;
+esac
+
+exit 0
+}}}
+
+
+=== ACPI events
+These are ACPI events I get on my Thinkpad X60s (use acpi_listen to make sure of your events).
+
+When AC is off:
+{{{#!text
+# /etc/acpi/events/ac_adapter_off
+# ACPI event when AC power is removed
+event=ac_adapter ACPI0003:00 00000080 00000000
+action=/etc/rc.powersave true
+}}}
+When AC is plugged in:
+{{{#!text
+# /etc/acpi/events/ac_adapter_on
+# ACPI event when AC power is plugged
+event=ac_adapter ACPI0003:00 00000080 00000001
+action=/etc/rc.powersave false
+}}}

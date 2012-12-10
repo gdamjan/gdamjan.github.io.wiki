@@ -1,0 +1,7 @@
+I want to connect to the diagnostics of my car, a Vectra B 1.6 16V petrol.
+
+[[http://www.paleotechnologist.net/?p=2605|Geek My Ride: Learning to speak OBD-II]]
+
+I could use arduino, vanilla AVR or the BusPirate v4
+
+Here's a picture where to look for the connector {{Vectra-OBD2.jpg}}

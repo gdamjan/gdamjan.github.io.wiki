@@ -1,0 +1,27 @@
+== Инсталација
+Инсталирани од пакет:
+* python-lxml
+* python-pychart
+* python2-psycopg2
+* postgresql
+
+{{{
+export PYTHONUSERBASE=~/OpenERP
+pip2 install openerp-server 
+}}}
+
+
+== Quick Postgresql setup
+{{{
+su -
+su - postgresql
+pg_ctl -D /var/lib/postgres/erp initdb
+pg_ctl -D /var/lib/postgres/erp -l logfile start
+}}}
+Сега мора да креираме postgres user со SUPERUSER привилегии за да може OpenERP да ја креира базата:
+{{{
+psql
+CREATE USER damjan WITH PASSWORD '' SUPERUSER;
+<ctrl-d>
+}}}
+{{{damjan}}} е Unix user-от под кој работи OpenERP

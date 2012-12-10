@@ -1,0 +1,24 @@
+== Building Angstrom
+
+Setup:
+{{{#!sh
+git clone git://git.angstrom-distribution.org/setup-scripts angstrom-oe
+cd angstrom-oe
+git checkout origin/oe-core -b oe-core
+MACHINE=beagleboard ./oebb.sh config beagleboard  
+}}}
+
+The build:
+{{{#!sh
+. ~/.oe/environment-oecore
+MACHINE=beagleboard ./oebb.sh update
+bitbake systemd-image
+}}}
+
+== Installing
+Resulting files will be in:
+{{{#!sh
+build/tmp-angstrom_2010_x-eglibc/deploy/images/beagleboard/
+}}}
+
+Read the docs here http://www.angstrom-distribution.org/demo/beagleboard/

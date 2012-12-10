@@ -1,0 +1,42 @@
+BreadBoarduino BOM:
+* BreadBoard
+* ATmega328pu DIP
+* 16 MHz Quartz or ceramic oscillator
+* reset button
+* 2x leds (power on, led 13)
+* 10K 1/4 W resistor
+* 6x 1K 1/4 W resistor
+* 5x 0.1uF Ceramic Capacitor
+* 4.7uF Ceramic Capacitor
+* 0.01uF Ceramic Capacitor
+* 2x 22pF Ceramic Capacitor (only with crystal)
+
+Power stage:
+* 1N4004
+* 7805 TO220
+* 100uF Electrolitic Capacitor
+* 2x 0.1uF Ceramic Capacitor
+* 47uF Electrolitic Capacitor
+* (MC33269D-5.0, MC33269ST-3.3T3)
+
+USB to serial:
+* 2x led (serial rx, tx to pc)
+* mini USB B type Female Connector
+* PPTC Resettable polyfuse
+
+Tutorial BOM:
+* 5 leds (green or red)
+* 2 small pushbuttons
+* 10K potentiometer
+* 1K potentiometer
+* 5 100 ohm resistors
+* 5 1K resistors
+* 5 10K resistors
+* CdS photocell sensor
+* жички за преспојување
+
+Advanced:
+* IR sensor
+* UltraSound distance
+* accelerometar
+* TVBgone

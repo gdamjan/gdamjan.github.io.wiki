@@ -1,0 +1,8 @@
+* [[https://github.com/luvit/luvit|luvit]]
+* WSGI: [[http://wsapi.luaforge.net/|WSAPI]]
+* greenlets are builtin: [[http://lua-users.org/wiki/CoroutinesTutorial|Lua Coroutines]], http://lua-users.org/wiki/MultiTasking
+* gevent: lua-ev, [[https://github.com/Neopallium/lua-handlers|lua-handlers]], [[http://concurrentlua.luaforge.net/introduction.html|ConcurentLua]]?
+* pip/virtualenv: luarocks?
+* GUI: [[https://github.com/mkottman/lqt|Qt]], [[http://luakit.org/|LuaKit]]
+* Jinja:
+* Werkzeug:
