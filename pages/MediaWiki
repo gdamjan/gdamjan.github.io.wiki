@@ -88,3 +88,38 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)$            mediawiki/index.php?title=$1 [NS,L,QSA]
 }}}
+
+== nginx & uWSGI ==
+
+{{{
+  # media wiki
+  location /resources {
+    alias /usr/share/webapps/mediawiki/resources/;
+  }
+  location /skins {
+    alias /usr/share/webapps/mediawiki/skins/;
+  }
+
+  location / {
+    uwsgi_pass 127.0.0.1:3035;
+    uwsgi_modifier1 14;
+  }
+}}}
+
+{{{#!ini
+[uwsgi]
+master = true
+socket = 127.0.0.1:3035
+plugins = php
+
+php-docroot = /usr/share/webapps/mediawiki
+php-allowed-ext = /usr/share/webapps/mediawiki/index.php
+php-allowed-ext = /usr/share/webapps/mediawiki/load.php
+# this is required only for the installation wizard
+#php-allowed-ext = /usr/share/webapps/mediawiki/mw-config/index.php
+php-set = open_basedir=/tmp/:/usr/share/pear/:/usr/share/webapps/mediawiki:/var/lib/mediawiki/
+php-set = date.timezone=Europe/Skopje
+processes = 5
+cheaper = 1
+chdir = /var/lib/mediawiki/
+}}}
