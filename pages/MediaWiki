@@ -91,7 +91,7 @@ RewriteRule ^(.*)$            mediawiki/index.php?title=$1 [NS,L,QSA]
 
 == nginx & uWSGI ==
 
-{{{
+{{{#!nginx
   # media wiki
   location /resources {
     alias /usr/share/webapps/mediawiki/resources/;
