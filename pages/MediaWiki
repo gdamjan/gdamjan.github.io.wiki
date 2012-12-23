@@ -116,6 +116,7 @@ plugins = php
 php-docroot = /usr/share/webapps/mediawiki
 php-allowed-ext = /usr/share/webapps/mediawiki/index.php
 php-allowed-ext = /usr/share/webapps/mediawiki/load.php
+php-allowed-ext = /usr/share/webapps/mediawiki/api.php
 # this is required only for the installation wizard
 #php-allowed-ext = /usr/share/webapps/mediawiki/mw-config/index.php
 php-set = open_basedir=/tmp/:/usr/share/pear/:/usr/share/webapps/mediawiki:/var/lib/mediawiki/
