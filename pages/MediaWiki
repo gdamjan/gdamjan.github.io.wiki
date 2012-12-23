@@ -101,6 +101,7 @@ RewriteRule ^(.*)$            mediawiki/index.php?title=$1 [NS,L,QSA]
   }
 
   location / {
+    include uwsgi_params;
     uwsgi_pass 127.0.0.1:3035;
     uwsgi_modifier1 14;
   }
