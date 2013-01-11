@@ -24,9 +24,9 @@ git clone -b 2.2-stable git://github.com/redmine/redmine.git redmine-2.2
 cd redmine-2.2
 }}}
 
-4. dependencies за redmine (во случајов без postgresql, sqlite и rmagick):
+4. dependencies за redmine (во случајов без ldap, rmagick и ниту една база):
 {{{#!sh
-bundle install --without=development test postgresql sqlite rmagick --path vendor
+bundle install --without=development test ldap mysql mysql2 postgresql sqlite rmagick --path vendor
 }}}
 
 
