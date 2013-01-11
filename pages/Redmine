@@ -66,6 +66,11 @@ bugs:~$ crontab -l
 @reboot $HOME/redmine-2.0/run.sh start
 }}}
 
+== uWSGI
+{{{#!sh
+uwsgi --plugin=rack --socket :3000 -M -p 2 \
+   --env RAILS_ENV=production --rack config.ru 
+}}}
 == Further reading
 * http://www.redmine.org/projects/redmine/wiki/RedmineInstall
 * http://www.redmine.org/projects/redmine/wiki/RedmineUpgrade
