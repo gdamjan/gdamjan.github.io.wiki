@@ -29,11 +29,6 @@ cd redmine-2.2
 bundle install --without=development test postgresql sqlite rmagick --path vendor
 }}}
 
-5. се инсталира thin како http сервер (други, покомплицирани опции се mongrel, passenger итн):
-{{{#!sh
-gem install --no-rdoc --no-ri thin
-}}}
-
 
 == Upgrade од претходна верзија
 
@@ -51,6 +46,14 @@ rake generate_secret_token
 
 == Running
 
+Две опции: thin или uWSGI
+
+=== thin
+
+thin e http сервер (други, покомплицирани опции се mongrel, passenger итн). Се инсталира со:
+{{{#!sh
+gem install --no-rdoc --no-ri thin
+}}}
 My custom script to run thin (redmine_dir/run.sh; chmod +x run.sh). It'll run 4 processes on ports 3000-3003
 
 {{{#!sh
@@ -66,11 +69,15 @@ bugs:~$ crontab -l
 @reboot $HOME/redmine-2.0/run.sh start
 }}}
 
-== uWSGI
+=== uWSGI
+
+uWSGI со rack plugin-инот без многу филозофија:
+
 {{{#!sh
 uwsgi --plugin=rack --socket :3000 -M -p 2 \
    --env RAILS_ENV=production --rack config.ru 
 }}}
+
 == Further reading
 * http://www.redmine.org/projects/redmine/wiki/RedmineInstall
 * http://www.redmine.org/projects/redmine/wiki/RedmineUpgrade
