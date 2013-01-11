@@ -20,14 +20,13 @@ rvm use 1.9.3 --default
 
 3. се инсталира redmine (од svn како препорака за лесно надградување):
 {{{#!sh
-svn co http://redmine.rubyforge.org/svn/branches/2.0-stable redmine-2.0
-cd redmine-2.0
+git clone -b 2.2-stable git://github.com/redmine/redmine.git redmine-2.2
+cd redmine-2.2
 }}}
 
 4. dependencies за redmine (во случајов без postgresql, sqlite и rmagick):
 {{{#!sh
-bundle install --without development test postgresql sqlite rmagick
-gem install --no-rdoc --no-ri ruby-openid
+bundle install --without=development test postgresql sqlite rmagick --path vendor
 }}}
 
 5. се инсталира thin како http сервер (други, покомплицирани опции се mongrel, passenger итн):
@@ -47,6 +46,7 @@ rake db:migrate RAILS_ENV=production
 rake RAILS_ENV=production redmine:plugins:migrate
 rake tmp:sessions:clear
 rake tmp:cache:clear
+rake generate_secret_token
 }}}
 
 == Running
