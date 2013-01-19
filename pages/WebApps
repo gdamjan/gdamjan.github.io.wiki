@@ -1,0 +1,9 @@
+a WebApp has the following resources:
+
+* read-only code
+  ** including read-only templates
+  ** read-only public static files (images, css and js)
+* read-only config file
+* read/write public files (optional, things users upload)
+* read/write temporal state (caches, sessions, can be database, files, memcache)
+* read/write persistent storage (usually a database)
