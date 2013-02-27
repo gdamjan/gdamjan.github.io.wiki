@@ -37,6 +37,7 @@ bundle install --without=development test ldap mysql mysql2 postgresql sqlite rm
 source "$HOME/.rvm/scripts/rvm"
 
 cd redmine_dir
+bundle update
 rake db:migrate RAILS_ENV=production 
 rake RAILS_ENV=production redmine:plugins:migrate
 rake tmp:sessions:clear
