@@ -2,6 +2,7 @@
 * weedfs
 * elliptics
 * riak_cs
+* OpenStack Storage (Swift)
 
 === Posix FS compatible
 * lustre
