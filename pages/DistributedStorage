@@ -1,0 +1,9 @@
+=== Key-Value storage
+* weedfs
+* elliptics
+* riak_cs
+
+=== Posix FS compatible
+* lustre
+* GlusterFS
+* ceph
