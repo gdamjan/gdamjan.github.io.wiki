@@ -78,6 +78,10 @@ uWSGI со rack plugin-инот без многу филозофија:
 uwsgi --plugin=rack --socket :3000 -M -p 2 \
    --env RAILS_ENV=production --rack config.ru 
 }}}
+== Debian 7
+
+Wheezy has a modern enough Ruby packages, so 
+{{{sudo apt-get install bundler ruby-mysql}}} will get you most system packages that you'll need.
 
 == Further reading
 * http://www.redmine.org/projects/redmine/wiki/RedmineInstall
