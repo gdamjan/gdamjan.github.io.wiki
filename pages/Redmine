@@ -26,7 +26,7 @@ cd redmine-2.2
 
 4. dependencies за redmine (во случајов без ldap, rmagick и ниту една база):
 {{{#!sh
-bundle install --without=development test ldap mysql mysql2 postgresql sqlite rmagick --path vendor
+bundle install --without=development test mysql postgresql sqlite rmagick --path vendor
 }}}
 
 
@@ -81,7 +81,7 @@ uwsgi --plugin=rack --socket :3000 -M -p 2 \
 == Debian 7
 
 Wheezy has a modern enough Ruby packages, so 
-{{{sudo apt-get install bundler ruby-mysql}}} will get you most system packages that you'll need.
+{{{sudo apt-get install bundler}}} will get you most system packages that you'll need.
 
 == Further reading
 * http://www.redmine.org/projects/redmine/wiki/RedmineInstall
