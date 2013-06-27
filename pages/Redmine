@@ -1,30 +1,21 @@
-Инсталација на Redmine 2.2 (RubyOnRails апликација) from scratch -- без системски ruby.
+Инсталација на Redmine 2.2 (RubyOnRails апликација) на Debian Wheezy.
 
-0. нов user:
+{{{sudo apt-get install ruby-dev bundler}}}
+
+
+1. нов user:
 {{{#!sh
 sudo adduser bugs
 sudo su - bugs
 }}}
 
-1. прво инсталираме [[http://rvm.beginrescueend.com/|rvm]]:
-{{{#!sh
-bash -s stable < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer)
-source ~/.rvm/scripts/rvm
-}}}
-
-2. се инсталира ruby 1.9.3:
-{{{#!sh
-rvm install 1.9.3
-rvm use 1.9.3 --default
-}}}
-
-3. се инсталира redmine (од svn како препорака за лесно надградување):
+2. се инсталира redmine (од svn како препорака за лесно надградување):
 {{{#!sh
 git clone -b 2.2-stable git://github.com/redmine/redmine.git redmine-2.2
 cd redmine-2.2
 }}}
 
-4. dependencies за redmine (во случајов rmagick, test, development не ни требаат, а ќе треба да си одберете барем една база и да ја извадите од долната листа):
+3. dependencies за redmine (во случајов rmagick, test, development не ни требаат, а ќе треба да си одберете барем една база и да ја извадите од долната листа):
 {{{#!sh
 bundle install --without=development rmagick test mysql postgresql sqlite --path vendor
 }}}
@@ -34,9 +25,8 @@ bundle install --without=development rmagick test mysql postgresql sqlite --path
 
 По копирање на базата и подесување на config/database.yml
 {{{#!sh
-source "$HOME/.rvm/scripts/rvm"
 
-cd redmine_dir
+cd redmine-2.2
 bundle update
 rake db:migrate RAILS_ENV=production 
 rake RAILS_ENV=production redmine:plugins:migrate
@@ -55,7 +45,7 @@ thin e http сервер (други, покомплицирани опции с
 {{{#!sh
 gem install --no-rdoc --no-ri thin
 }}}
-My custom script to run thin (redmine_dir/run.sh; chmod +x run.sh). It'll run 4 processes on ports 3000-3003
+My custom script to run thin (redmine-2.2/run.sh; chmod +x run.sh). It'll run 4 processes on ports 3000-3003
 
 {{{#!sh
 #! /bin/sh
@@ -67,7 +57,7 @@ thin --tag redmine -e production -a 127.0.0.1 -p 3000 -s 4 "$@" # start/stop
 I currently run redmine from @reboot in cron:
 {{{#!sh
 bugs:~$ crontab -l
-@reboot $HOME/redmine-2.0/run.sh start
+@reboot $HOME/redmine-2.2/run.sh start
 }}}
 
 === uWSGI
@@ -93,10 +83,7 @@ rack      = config.ru
 rbrequire = rubygems
 rbrequire = bundler/setup
 }}}
-== Debian 7
 
-Wheezy has a modern enough Ruby packages, so 
-{{{sudo apt-get install bundler}}} will get you most system packages that you'll need.
 
 == Further reading
 * http://www.redmine.org/projects/redmine/wiki/RedmineInstall
