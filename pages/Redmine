@@ -74,7 +74,7 @@ env       = RAILS_ENV=production
 logto     = /var/log/uwsgi/bugs.log
 
 home      = /home/bugs
-chdir     = %(home)/redmine
+chdir     = %(home)/redmine-2.2
 uid       = bugs
 
 plugin    = rack
