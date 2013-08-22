@@ -61,10 +61,6 @@ damjan$ ls xxx/lib/python2.6/site-packages/ # too see how simple and elegant it 
 
 
 
-BTW.
-
-Be a good citizen, use [[http://pypi.python.org/pypi/pip/|pip]] to install Python packages and [[http://pypi.python.org/pypi/distribute/|distribute]] instead of setuptools!!!
-
 
 TODO:
 * error handling and reporting
