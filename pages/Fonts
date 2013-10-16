@@ -1,0 +1,8 @@
+== Листа на ок фонтови со кирилица ==
+
+|=Фонтови |Ѝ  Ѐ|=mkd italic glyphs|=mkd locl flag|забелешка|
+|[[http://dejavu-fonts.org/|DejaVu]] Sans, Mono и Serif|✔|✔|✔|едни од најдобрите што се однесува до подршка за unicode и OTF/TTF опциите|
+|[[http://font.ubuntu.com/|Ubuntu fonts]] Sans, Monospaced, Condensed|✔|?|?||
+|[[https://fedorahosted.org/liberation-fonts/|Liberation]] Sans, Mono, Serif|?|?|?|направени да ги емулираат Arial, Times New Roman, and Courier New|
+|[[https://github.com/w0ng/googlefontdirectory/|Google fonts]]|?|?|?||
+|[[http://scripts.sil.org/gentium|Gentium Plus]]|?|?|?|треба да се контрибуираат соодветни MKD locl flag-ови|
