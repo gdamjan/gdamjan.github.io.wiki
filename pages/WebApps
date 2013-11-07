@@ -26,5 +26,6 @@ a WebApp has the following resources:
 
 
 * hatta + uwsgi http://hatta-wiki.org/Install%20with%20uWSGI%20in%20USERBASE
-* Redmine
-* Drupal
+* Redmine (rails)
+* Drupal (php)
+* Java
