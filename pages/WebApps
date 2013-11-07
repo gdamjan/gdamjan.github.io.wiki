@@ -21,3 +21,10 @@ a WebApp has the following resources:
 * user/group id
 * ulimits/priorities/io scheduling…
 * stdin/stdout/stderr/logs
+
+=== Examples
+
+
+* hatta + uwsgi http://hatta-wiki.org/Install%20with%20uWSGI%20in%20USERBASE
+* Redmine
+* Drupal
