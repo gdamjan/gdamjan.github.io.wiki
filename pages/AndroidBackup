@@ -1,0 +1,9 @@
+== What needs to be backed-up before reinstalling Android ==
+
+* /data/misc/wifi/wpa_supplicant.conf 
+* application list
+* SMSs
+* other settings
+
+
+Ideally all (or most) of these would be backed-up directly to owncloud
