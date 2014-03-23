@@ -1,0 +1,23 @@
+Get latest b2g localizer build from aurora (since that’s where l10n usually happens):
+http://ftp.mozilla.org/pub/mozilla.org/b2g/nightly/latest-mozilla-aurora/
+
+{{{
+git clone git://github.com/mozilla-b2g/gaia.git
+hg clone https://hg.mozilla.org/gaia-l10n/en-US
+hg clone https://hg.mozilla.org/gaia-l10n/mk
+}}}
+
+{{{
+cd gaia/locales/
+ln -s ../../mk
+echo '{ "mk" : "Македонски" }' > languages_mk.json
+}}}
+
+{{{
+cd ..
+make profile LOCALE_BASEDIR=locales/ \
+          LOCALES_FILE=locales/languages_mk.json \
+          GAIA_DEFAULT_LOCALE=mk \
+          GAIA_KEYBOARD_LAYOUTS=en,mk
+../b2g/b2g-bin -profile profile/
+}}}
