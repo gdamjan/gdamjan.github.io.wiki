@@ -12,7 +12,7 @@ hg clone https://hg.mozilla.org/gaia-l10n/mk
 
 {{{
 cd gaia/locales/
-ln -s ../../mk
+ln -s ../../mk mk
 echo '{ "mk" : "Македонски" }' > languages_mk.json
 }}}
 
