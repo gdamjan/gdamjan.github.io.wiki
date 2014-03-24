@@ -2,6 +2,9 @@ Get latest b2g localizer build from aurora (since that’s where l10n usually ha
 http://ftp.mozilla.org/pub/mozilla.org/b2g/nightly/latest-mozilla-aurora/
 
 {{{
+mkdir FirefoxOS-l10n
+cd FirefoxOS-l10n
+
 git clone git://github.com/mozilla-b2g/gaia.git
 hg clone https://hg.mozilla.org/gaia-l10n/en-US
 hg clone https://hg.mozilla.org/gaia-l10n/mk
