@@ -5,7 +5,7 @@ http://ftp.mozilla.org/pub/mozilla.org/b2g/nightly/latest-mozilla-aurora/
 mkdir FirefoxOS-l10n
 cd FirefoxOS-l10n
 
-git clone git://github.com/mozilla-b2g/gaia.git
+git clone -b v1.4 git://github.com/mozilla-b2g/gaia.git
 hg clone https://hg.mozilla.org/gaia-l10n/en-US gaia-en-US
 hg clone https://hg.mozilla.org/gaia-l10n/mk gaia-mk
 }}}
