@@ -24,3 +24,10 @@ make profile LOCALE_BASEDIR=locales/ \
           GAIA_KEYBOARD_LAYOUTS=en,mk
 ../b2g/b2g-bin -profile profile/
 }}}
+
+
+You can push some apps from profile/ to a phone, for example the keyboard app:
+{{{
+sudo adb remount
+sudo adb push profile/webapps/keyboard.gaiamobile.org/application.zip /system/b2g/webapps/keyboard.gaiamobile.org/application.zip
+}}}
