@@ -63,6 +63,22 @@ rbrequire = rubygems
 rbrequire = bundler/setup
 }}}
 
+{{{
+server {
+   ....
+   root /home/bugs/redmine/public/;
+
+   location / {
+      try_files $uri @redmine;
+   }
+
+   location @redmine {
+      include uwsgi_params;
+      uwsgi_modifier1 7;
+      uwsgi_pass 127.0.0.1:4013;
+   }
+}
+
 === thin
 
 thin e http сервер (други, покомплицирани опции се mongrel, passenger итн). Се инсталира со:
