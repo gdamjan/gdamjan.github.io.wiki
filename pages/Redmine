@@ -37,7 +37,31 @@ rake generate_secret_token
 
 == Running
 
-Две опции: thin или uWSGI
+Две опции: uWSGI или thin
+
+=== uWSGI
+
+uWSGI со rack plugin-инот без многу филозофија:
+
+{{{#!ini
+[uwsgi]
+master    = true
+processes = 6
+cheaper   = 2
+socket    = 127.0.0.1:4013
+env       = RAILS_ENV=production
+logto     = /var/log/uwsgi/%n.log
+
+home      = /home/bugs
+chdir     = %(home)/redmine-2.5
+uid       = bugs
+
+plugin    = rack
+rack      = config.ru
+
+rbrequire = rubygems
+rbrequire = bundler/setup
+}}}
 
 === thin
 
@@ -58,30 +82,6 @@ I currently run redmine from @reboot in cron:
 {{{#!sh
 bugs:~$ crontab -l
 @reboot $HOME/redmine-2.5/run.sh start
-}}}
-
-=== uWSGI
-
-uWSGI со rack plugin-инот без многу филозофија:
-
-{{{#!ini
-[uwsgi]
-master    = true
-processes = 6
-cheaper   = 2
-socket    = 127.0.0.1:4013
-env       = RAILS_ENV=production
-logto     = /var/log/uwsgi/bugs.log
-
-home      = /home/bugs
-chdir     = %(home)/redmine-2.5
-uid       = bugs
-
-plugin    = rack
-rack      = config.ru
-
-rbrequire = rubygems
-rbrequire = bundler/setup
 }}}
 
 
