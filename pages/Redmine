@@ -78,13 +78,16 @@ server {
       uwsgi_pass 127.0.0.1:4013;
    }
 }
+}}}
 
 === thin
 
 thin e http сервер (други, покомплицирани опции се mongrel, passenger итн). Се инсталира со:
+
 {{{#!sh
 gem install --no-rdoc --no-ri thin
 }}}
+
 My custom script to run thin (redmine-2.5/run.sh; chmod +x run.sh). It'll run 4 processes on ports 3000-3003
 
 {{{#!sh
