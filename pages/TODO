@@ -1,11 +1,7 @@
 = Ствари за виртуелната =
 
-* Project management? Trac/Redmine/github?
+
 * metafeed / lifestream (blog posts, events)
-* vimrc
-* muttrc
-* Calendar server ([[http://www.davical.org/|davical]])
-* SSL certificate?
 * Backup to Amazon S3
 
 
@@ -17,27 +13,15 @@
 
 
 == IRC ==
-* znc
 * web interface for znc (www.qwebirc.org or [[http://github.com/flakes/znc/commits/webchat|znc webchat]])
-* console interface for znc (weechat or irssi)
 
 
 == Jabber ==
 * web access to jabber (Strophe.js // www.ijab.im)
 * presence bot for jabber?
 
-== Debian Squeeze ==
-* up-to-date CouchDB
-* up-to-date dovecot
 
-== WEB ==
-* nginx + uwsgi is good for everything including cgi
-* PHP?
-* blog platform ([[http://mynt.mirroredwhite.com/|mynt]] изгледа боље од [[https://github.com/hyde/hyde|hyde]])
-* cgit
 
 == Друго ==
-* програм за презентации со uzbl
-* couchapp за paste (vmetni.com)
 * кратки линкови / со qr / Flask
-* Facebook / Twitter backup
+* Facebook backup
