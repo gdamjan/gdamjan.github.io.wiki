@@ -31,3 +31,7 @@ You can push some apps from profile/ to a phone, for example the keyboard app:
 sudo adb remount
 sudo adb push profile/webapps/keyboard.gaiamobile.org/application.zip /system/b2g/webapps/keyboard.gaiamobile.org/application.zip
 }}}
+
+=== Алатки за Windows ===
+ * notepad plus plus - подесен за unix line ending и utf-8 без bom
+ * tortoiseHG
