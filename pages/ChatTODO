@@ -13,3 +13,7 @@ Prosody + Conversations both support xep-0198, which means they work nicely when
 * OTR (doesn't depend on the server though)
 
 What domain to use bagra.org or spodeli.org?
+
+Also see:
+* is it possible to run on port 443
+* is it possible to run it as an onion hidden node (does it even make sense)
