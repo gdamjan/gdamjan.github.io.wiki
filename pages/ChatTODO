@@ -1,15 +1,15 @@
-Replace Telegram and stuff
-==========================
+= Replace Telegram (whatsup, viber, fb messenger) and stuff =
 
 Prosody + Conversations both support xep-0198, which means they work nicely when the connection breaks. I additionally need:
 
 * web client (https://github.com/otalk/otalk-deprecated)
+* desktop client (gajim?)
 * irc gateway, so I get the benefit of xep-0198 on a mobile too
 * xmpp gateway to merge my gdamjan@gmail.com account
+* XEP-0280: carbon copy
+* XEP-0313: Message Archive Management
 * sharing images/videos?
 * video/voice calls (web and client)?
 * OTR (doesn't depend on the server though)
-* XEP-0280: carbon copy
-* XEP-0313: Message Archive Management
 
 What domain to use bagra.org or spodeli.org?
