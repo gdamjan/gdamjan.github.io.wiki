@@ -6,7 +6,7 @@
 1. нов user:
 {{{#!sh
 sudo adduser bugs
-sudo su - bugs
+sudo -i -u bugs
 }}}
 
 2. се инсталира redmine (од svn како препорака за лесно надградување):
