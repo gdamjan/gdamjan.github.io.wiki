@@ -28,11 +28,11 @@ bundle install --without=development rmagick test mysql postgresql sqlite --path
 
 cd redmine-2.5
 bundle update
-rake RAILS_ENV=production db:migrate
-rake RAILS_ENV=production redmine:plugins:migrate
-rake tmp:sessions:clear
-rake tmp:cache:clear
-rake generate_secret_token
+bundle exec rake RAILS_ENV=production db:migrate
+bundle exec rake RAILS_ENV=production redmine:plugins:migrate
+bundle exec rake tmp:sessions:clear
+bundle exec rake tmp:cache:clear
+bundle exec rake generate_secret_token
 }}}
 
 == Running
