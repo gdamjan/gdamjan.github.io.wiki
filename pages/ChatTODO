@@ -2,7 +2,7 @@
 
 Prosody + Conversations both support xep-0198, which means they work nicely when the connection breaks. I additionally need:
 
-* web client (https://github.com/otalk/otalk-deprecated)
+* web client (http://getkaiwa.com/)
 * desktop client (gajim?)
 * irc gateway, so I get the benefit of xep-0198 on a mobile too (biobumi)
 * xmpp gateway to merge my gdamjan@gmail.com account
