@@ -12,3 +12,8 @@ $ sudo adb shell
 su -
 flash_image recovery /sdcard/download/openrecovery-TWRP-ace-2.8.6.0-unofficial.img
 }}}
+
+=== Boot ===
+
+For some reason boot.img needs to be reflashed:
+{{{fastboot flash boot boot.img}}}
