@@ -10,23 +10,23 @@
   ** backlight control
   ** wifi driver
 * libinput support for touch?
-
+* sleep / powersafe modes
 
 === Apps ===
 
 * desktop / window manager
+* onscreen keyboard + mk support
 * book reader / book index (mobi, epub, awz3, html, pdf, comics)
 * browser
 * terminal
 * calendar
 * email client
 * rss reader
-* onscreen keyboard + mk support
-
+* xmpp
 
 === Utils ===
 
-* wifi setup
+* wifi setup (networkd + wpa_supplicant)
 * backlight setup
 * battery status
 * data sync (ocsync) / owncloud-client
