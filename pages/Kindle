@@ -1,0 +1,33 @@
+= Kindle wishlist =
+
+* Linux distro / UbuntuCore based
+* X / wayland / Firefox OS / Android ?
+* needed kernel support for:
+  ** video output
+  ** touch input
+  ** sensors (cover/lid, temp?)
+  ** battery status
+  ** backlight control
+  ** wifi driver
+* libinput support for touch?
+
+
+=== Apps ===
+
+* desktop / window manager
+* book reader / book index
+* browser
+* terminal
+* calendar
+* email client
+* rss reader
+* onscreen keyboard + mk support
+
+
+=== Utils ===
+
+* wifi setup
+* backlight setup
+* battery status
+* data sync (ocsync) / owncloud-client
+* ssh (server/client) / bash / rsync / etc
