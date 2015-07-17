@@ -14,6 +14,7 @@ Dont forget, UEFI requires GPT.
 …
 
 == References ==
+* http://tomsblog.gschwinds.net/2014/08/uefi-secure-boot-hands-on-experience/
 * https://fedoraproject.org/wiki/Using_UEFI_with_QEMU
 * https://wiki.ubuntu.com/SecurityTeam/SecureBoot
 * http://en.altlinux.org/UEFI_SecureBoot_mini-HOWTO
