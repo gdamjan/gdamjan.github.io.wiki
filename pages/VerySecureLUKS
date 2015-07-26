@@ -29,3 +29,9 @@ So the idea is to make a physically unmovable device that securely provides the 
 === Don't forget ===
 * Have a backup of the LUKS header
 * Have a backup passphrase for the LUKS volume if this fragile scheme fails :)
+
+=== Other attacks ===
+This doesn't help against:
+* freezing the ram memory and extracting your keys (I'm thinking of heaters around the ram)
+* connecting directly to the motherboard or cpu, somehow debugging them
+… not yet, maybe the device should just sense proximity of attackers, and shutdown the pc, and self-destruct
