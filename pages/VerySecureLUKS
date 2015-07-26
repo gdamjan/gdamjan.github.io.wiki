@@ -25,3 +25,7 @@ So the idea is to make a physically unmovable device that securely provides the 
 === Some other interesting LUKS projects ===
  * [[https://github.com/shpedoikal/tpm-luks|tpm-luks]] - but this still allows for the whole computer to be stolen
  * [[https://github.com/cornelinux/yubikey-luks|YubiKey LUKS]] - good for laptops, 2-factor LUKS, etc.
+
+=== Don't forget ===
+* Have a backup of the LUKS header
+* Have a backup passphrase for the LUKS volume if this fragile scheme fails :)
