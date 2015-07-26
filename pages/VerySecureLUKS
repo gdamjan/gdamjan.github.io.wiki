@@ -19,7 +19,7 @@ So the idea is to make a physically unmovable device that securely provides the 
 * DH communication to foil passive overhearing of the key
 * has battery to detect attacks when there's no power
 * detects if usb is tampered with (a mitm attack)
-* detects if it's physically moved away (secure lanyard)
+* detects if it's physically moved away (a securely affixed lanyard)
 
 
 === Some other interesting LUKS projects ===
