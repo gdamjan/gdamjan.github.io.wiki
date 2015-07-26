@@ -1,0 +1,27 @@
+= Very Secure LUKS =
+
+… for unattended boots of home servers.
+
+Even when using [[https://gitlab.com/cryptsetup/cryptsetup/wikis/home|LUKS]] to encrypt your root (/) partition, this still requires the kernel and initramfs on an unencrypted /boot partition. And LUKS requires a key or a passphrase to unlock your root partition. 
+
+If you leave that key/passphrase on /boot, stealing and reading your hard-drive will reveal the key, and foil the protection of LUKS.
+
+If you don't, you have to be physically present when you computer boots. That's fine for laptops, not acceptable for a home server.
+
+I want my home server to boot unattended, but if it (the server or just the hard-drive) is stolen it shouldn't be possible to read the contents from the hard-drive. If it's stolen and returned, it also shouldn't be possible to foil me into revealing my passphrase or key (but perhaps SecureBoot is a good enough solution against this attack).
+
+== LUKS on a home server ==
+
+So the idea is to make a physically unmovable device that securely provides the LUKS key, but is destroyed as soon someone tries to move your server. In a more profesionall environment you'd put the whole server in a vault. But let's try and do something simpler.
+
+* device plugs to usb for host communication (or pci/pcie?)
+* stores the key for LUKS
+* DH communication to foil passive overhearing of the key
+* has battery to detect attacks when there's no power
+* detects if usb is tampered with (a mitm attack)
+* detects if it's physically moved away (secure lanyard)
+
+
+=== Some other interesting LUKS projects ===
+ * [[https://github.com/shpedoikal/tpm-luks|tpm-luks]] - but this still allows for the whole computer to be stolen
+ * [[https://github.com/cornelinux/yubikey-luks|YubiKey LUKS]] - good for laptops, 2-factor LUKS, etc.
