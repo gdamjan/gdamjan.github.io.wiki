@@ -12,7 +12,7 @@ I want my home server to boot unattended, but if it (the server or just the hard
 
 == LUKS on a home server ==
 
-So the idea is to make a physically unmovable device that securely provides the LUKS key, but is destroyed as soon someone tries to move your server. In a more profesionall environment you'd put the whole server in a vault. But let's try and do something simpler.
+So the idea is to make a physically unmovable device that securely provides the LUKS key, but is destroyed (or rendered inoperative) as soon someone tries to move your server. In a more professional environment you'd put the whole server in a vault. But let's try and do something simpler.
 
 * device plugs to usb for host communication (or pci/pcie?)
 * stores the key for LUKS
