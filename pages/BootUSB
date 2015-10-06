@@ -30,7 +30,7 @@ syslinux -d syslinux /dev/sdc1
 Со тоа, syslinux boot loader-от е инсталиран на првата партиција (sdc1) на USB-то. Останува само последниот чекор, а тоа е инсталирање на Master Boot Record на самото USB (а не во партицијата). За тоа ќе го искористиме стандардното MBR кое доаѓа со syslinux:
 
 {{{#!sh
-cat /usr/lib/syslinux/mbr.bin > /dev/sdc
+dd if=/usr/lib/syslinux/bios/mbr.bin of=/dev/sdc
 }}}
 
 Напомена: важно е да се примети разликата, во горните команди syslinux се инсталира во партицијата (на sdc1), но mbr-то се инсталира директно на дискот (на sdc).
