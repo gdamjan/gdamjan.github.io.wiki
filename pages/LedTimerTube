@@ -1,0 +1,21 @@
+== A LED tube used for timing talks
+
+{{http://bachhoa24.com/images/classifieds/2013/12/30/1388379760_f7e24d79.jpg}}
+
+Inputs:
+* usb
+* bluetooth
+* wifi
+
+Features/commands:
+* set timer (green=4*60, yellow=60, red=10, buzz=False)
+* start/pause/stop
+* ambient glow
+
+Frontend:
+* QML Desktop app
+* WebApp?
+
+=== LED Tube Hardware
+
+* Prebuilt?
