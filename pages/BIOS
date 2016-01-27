@@ -9,3 +9,4 @@
 * sudo efibootmgr -c -l '\Efi\Flash\Bootx64.efi' -L 'BIOS update'
 * reboot …  wait … system will reboot twice. when the bios update application shows again, reboot, press F1 to enter the bios, and remove the 'BIOS update' option from the boot menu
 * save and restart
+* sudo rm /boot/EFI/Flash/Bootx64.efi # lets not leave signed uefi binaries around
