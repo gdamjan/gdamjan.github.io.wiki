@@ -8,4 +8,4 @@
 * sudo sbsign --key $CERTDIR/db.key --cert $CERTDIR/db.crt --output /boot/EFI/Flash/Bootx64.efi /mnt/EFI/boot/Bootx64.efi # if you use secureboot
 * sudo efibootmgr -c -l '\Efi\Flash\Bootx64.efi' -L 'BIOS update'
 * reboot …  wait … system will reboot twice. when the bios update application shows again, reboot, press F1 to enter the bios, and remove the 'BIOS update' option from the boot menu
-* reboot
+* save and restart
