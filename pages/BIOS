@@ -5,6 +5,6 @@
 * sudo mount -o loop,offset=$((32*512)) jbuj55wd.img /mnt
 * sudo cp -r /mnt/Flash/* /boot/Flash/
 * sudo cp /mnt/EFI/boot/Bootx64.efi /boot/EFI/Flash/Bootx64.efi # or
-* sudo sbsign --key $CERTDIR/db.key --cert $CERTDIR/db.crt --output /boot/EFI/Flash/Bootx64.efi /mnt/EFI/boot/Bootx64.efi 
+* sudo sbsign --key $CERTDIR/db.key --cert $CERTDIR/db.crt --output /boot/EFI/Flash/Bootx64.efi /mnt/EFI/boot/Bootx64.efi # if you use secureboot
 * sudo efibootmgr -c -l '\Efi\Flash\Bootx64.efi' -L 'BIOS update'
 * reboot … wait
