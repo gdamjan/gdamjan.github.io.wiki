@@ -5,6 +5,7 @@
 * app settings
 * sms/call log
 * TOTPs
+* ConnectBot - ssh keys
 
 
 Ideally all (or most) of these would be backed-up directly to owncloud
