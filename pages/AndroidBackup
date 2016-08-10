@@ -4,6 +4,7 @@
 * application list
 * app settings
 * sms/call log
+* TOTPs
 
 
 Ideally all (or most) of these would be backed-up directly to owncloud
