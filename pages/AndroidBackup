@@ -2,7 +2,8 @@
 
 * /data/misc/wifi/wpa_supplicant.conf 
 * application list
-* other settings
+* app settings
+* sms/call log
 
 
 Ideally all (or most) of these would be backed-up directly to owncloud
