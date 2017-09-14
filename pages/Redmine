@@ -11,8 +11,8 @@ sudo -i -u bugs
 
 2. се инсталира redmine (од svn како препорака за лесно надградување):
 {{{#!sh
-git clone -b 2.5-stable git://github.com/redmine/redmine.git redmine-2.5
-cd redmine-2.5
+git clone -b 3.3-stable git://github.com/redmine/redmine.git redmine-3.3
+cd redmine-3.3
 }}}
 
 3. dependencies за redmine (во случајов rmagick, test, development не ни требаат, а ќе треба да си одберете барем една база и да ја извадите од долната листа):
@@ -26,7 +26,7 @@ bundle install --without=development rmagick test mysql postgresql sqlite --path
 По копирање на базата и подесување на config/database.yml
 {{{#!sh
 
-cd redmine-2.5
+cd redmine-3.3
 bundle update
 bundle exec rake RAILS_ENV=production db:migrate
 bundle exec rake RAILS_ENV=production redmine:plugins:migrate
@@ -53,7 +53,7 @@ env       = RAILS_ENV=production
 logto     = /var/log/uwsgi/%n.log
 
 home      = /home/bugs
-chdir     = %(home)/redmine-2.5
+chdir     = %(home)/redmine-3.3
 uid       = bugs
 
 plugin    = rack
@@ -88,7 +88,7 @@ thin e http сервер (други, покомплицирани опции с
 gem install --no-rdoc --no-ri thin
 }}}
 
-My custom script to run thin (redmine-2.5/run.sh; chmod +x run.sh). It'll run 4 processes on ports 3000-3003
+My custom script to run thin (redmine-3.3/run.sh; chmod +x run.sh). It'll run 4 processes on ports 3000-3003
 
 {{{#!sh
 #! /bin/sh
@@ -100,7 +100,7 @@ thin --tag redmine -e production -a 127.0.0.1 -p 3000 -s 4 "$@" # start/stop
 I currently run redmine from @reboot in cron:
 {{{#!sh
 bugs:~$ crontab -l
-@reboot $HOME/redmine-2.5/run.sh start
+@reboot $HOME/redmine-3.3/run.sh start
 }}}
 
 
