@@ -1,4 +1,4 @@
-Инсталација на Redmine 2.5 (RubyOnRails апликација) на Debian Wheezy.
+Инсталација на Redmine 3.3 (RubyOnRails апликација) на Debian Wheezy.
 
 {{{sudo apt-get install ruby-dev bundler}}}
 
