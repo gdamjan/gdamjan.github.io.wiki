@@ -1,0 +1,15 @@
+Features required if I was to use a window manager (i3, awesome) instead of KDE:
+
+* systray icons: old style (xembed) and new style (dbus/app-indicator)
+* xkb support: keyboard layout per window, realtime indicator widget
+* xrandr support: don't crash, don't put windows on secondary screen
+* PulseAudio integration: mic, speakers mute, volume up and down keys, OSD display, realtime indicator widget
+* Bluetooth support: good applet (blueman?)
+* NetworkManager support: good applet (nm-applet is fine)
+* Display brightness: handle up/down keys, OSD
+* udisks2 applet
+* upowerd applet
+* custom window rules
+* full keyboard control
+* compositing window manager - not for the effects, but performance (ie. no flicker) - but also some effects :)
+* Wayland migration path
