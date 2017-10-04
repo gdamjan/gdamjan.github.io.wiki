@@ -12,6 +12,7 @@ Features required if I was to use a window manager (i3, awesome) instead of KDE:
 * udisks2 applet
 * upowerd applet
 * Proper and secure screen locking (with inhibitors)
+* pop-up notifications
 
 Nice to have:
 * compositing window manager - not for the effects, but performance (ie. no flicker) - but also some effects :)
