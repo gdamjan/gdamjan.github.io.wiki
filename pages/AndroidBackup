@@ -1,7 +1,7 @@
 == What needs to be backed-up before reinstalling Android ==
 
 * wifi passwords (/data/misc/wifi/wpa_supplicant.conf)
-* application list
+* application list (fdroidcl search -i -q)
 * app settings
 * sms/call log (sms backup+)
 * TOTPs (/data/data/org.fedorahosted.freeotp/shared_prefs/tokens.xml)
