@@ -6,6 +6,9 @@
 * sms/call log (sms backup+)
 * TOTPs (/data/data/org.fedorahosted.freeotp/shared_prefs/tokens.xml)
 * ConnectBot - ssh keys
+* k9mail settings
+* converastion
+* riot
 
 
 Ideally all (or most) of these would be backed-up directly to owncloud
