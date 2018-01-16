@@ -1,0 +1,17 @@
+== 2c.mk VPS inventory ==
+
+* postfix
+* mailman -> postfix
+* mysql
+* influxdb
+* grafana
+* elasticsearch
+* couchdb
+* nginx
+* uwsgi
+  ** drupal -> mysql
+  ** mediawiki -> mysql
+  ** redmine -> mysql
+  ** mailman cgi web interface
+* feed2tweet (cron)
+* erlbot -> couchdb
