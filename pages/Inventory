@@ -14,4 +14,4 @@
   ** redmine -> mysql
   ** mailman cgi web interface
 * feed2tweet (cron)
-* erlbot -> couchdb
+* erlbot -> couchdb -> elasticsearch
