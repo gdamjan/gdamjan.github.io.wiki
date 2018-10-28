@@ -1,7 +1,0 @@
-A drop zone for random notes and scripts.
-
-Powered by [[http://hatta-wiki.org|hatta]], it uses a 
-[[http://hatta-wiki.org/MarkupSummary|Creole]]-like markup.
-
-[[+index|Index of all pages]]
-
