@@ -2,7 +2,7 @@
 
 Install everything:
 
-{{{#!sh
+{{{
 apt-get update
 apt-get install libapache2-mod-wsgi
 apt-get install python-moinmoin
@@ -10,14 +10,14 @@ apt-get install python-moinmoin
 
 Create a special user for the wiki (locked out):
 
-{{{#!sh
+{{{
 adduser moin
 passwd -l moin
 }}}
 
 Copy files needed for the Moin instance:
 
-{{{#!sh
+{{{
 cp -r /usr/share/moin/data /usr/share/moin/underlay /home/moin
 chown -R moin:moin /home/moin/data/ /home/moin/underlay/
 mkdir /home/moin/py-lib
@@ -26,7 +26,7 @@ mkdir /home/moin/py-lib
 There are 3 config files needed. The apache configuration ##moin-apache.conf##,
 the mod_wsgi app file ##moin.wsgi## and moinmoin's ##wikiconfig.py##.
 
-{{{#!sh
+{{{
 cp /usr/share/moin/server/moin.wsgi /home/moin
 cp /usr/share/moin/config/wikiconfig.py /home/moin/py-lib/wikiconfig.py
 
@@ -36,14 +36,14 @@ ln -s /home/moin/moin-apache.conf /etc/apache2/sites-enabled/001-moin
 In the end just restart the Apache server. It should start several ##wsgi-moin##
 child processes.
 
-{{{#!sh
+{{{
 /etc/init.d/apache2 restart
 }}}
 
 === Typical config files:
 
 moin-apache.conf:
-{{{#!apacheconf
+{{{
 WSGIScriptAlias / /home/moin/moin.wsgi
 WSGIDaemonProcess moin user=moin group=moin home=/home/moin processes=5 threads=10 maximum-requests=1000 umask=0007 display-name=wsgi-moin python-path=/home/moin/py-lib
 WSGIProcessGroup moin
@@ -51,7 +51,7 @@ Alias /moin_static193 "/usr/share/moin/htdocs/"
 }}}
 
 moin.wsgi:
-{{{#!python
+{{{
 import sys, os
 
 from MoinMoin.web.serving import make_application

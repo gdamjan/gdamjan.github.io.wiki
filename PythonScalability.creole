@@ -1,6 +1,6 @@
 Python-овиот стандарден threading.Thread креира класични системски нишки (thread) од оперативниот систем. Linux и Windows користат 2MB и 1MB **адресен простор** за секоја нишка, соодветно. Иако тие 1-2MB не се алоцирана меморија, сепак го ограничуваат бројот на нишки по процес. Да видиме на колку:
 
-{{{#!python
+{{{
 # Threading scalability example
 import os
 from time import sleep
@@ -37,7 +37,7 @@ print open("/proc/%d/status" % os.getpid()).read()
 
 Сега истиот пример со gevent/greenlet кои имплементираат не-системски нишки, уште наречени и корутини или lightweight процеси/таскови. Стоилјади не се проблем, за милион веќе е потребен повеќе RAM:
 
-{{{#!python
+{{{
 import os, time
 from gevent import Greenlet, sleep
 

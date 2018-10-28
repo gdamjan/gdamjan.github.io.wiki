@@ -2,7 +2,7 @@
 
 Install Trac with pip and [[pep-370]]
 
-{{{#!sh
+{{{
 mkdir Trac
 cd Trac
 export PYTHONUSERBASE=$PWD/.py-env
@@ -16,13 +16,13 @@ mkdir Project1
 
 Run either the builtin server:
 
-{{{#!sh
+{{{
 ./.py-env/bin/tracd -s --port 8000 Trac/Project1
 }}}
 
 or, for better scalability [[http://projects.unbit.it/uwsgi/|uwsgi]]. Put this in Trac/uwsgi.ini:
 
-{{{#!ini
+{{{
 [uwsgi]
 plugin = python
 processes = 2
@@ -41,6 +41,6 @@ env = TRAC_ENV=%d/Project1
 
 and then run with:
 
-{{{#!sh
+{{{
 uwsgi --ini Trac/uwsgi.ini
 }}}

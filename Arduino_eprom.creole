@@ -2,7 +2,7 @@
 [[http://wiki.lugola.net/Хаклаб/Проекти/Arduino_базиран_EPROM_програматор|EPROM програматор]] направен со Arduino.
 
 == Main stuff:
-{{{#!cpp
+{{{
 /*
  *    EPROM programmer
  *
@@ -94,7 +94,7 @@ void loop() {
 }}}
 
 == Reader:
-{{{#!cpp
+{{{
 /*  
  *  READ a byte from the EPROM data bus, pin by pin from the data pins
  *  The data pins must be set to INPUT mode before calling this proc 
@@ -128,7 +128,7 @@ void readLoop() {
 }}}
 
 == Writer:
-{{{#!cpp
+{{{
 char buffer[256];
 
 /* write a byte out to pins */
@@ -221,7 +221,7 @@ void writeLoop() {
 }}}
 
 == Python control script:
-{{{#!python
+{{{
 import serial
 import struct, time
 ser = serial.Serial("/dev/ttyUSB1", 115200, timeout=2)

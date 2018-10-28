@@ -4,19 +4,19 @@
 
 
 1. нов user:
-{{{#!sh
+{{{
 sudo adduser bugs
 sudo -i -u bugs
 }}}
 
 2. се инсталира redmine (од svn како препорака за лесно надградување):
-{{{#!sh
+{{{
 git clone -b 3.3-stable git://github.com/redmine/redmine.git redmine-3.3
 cd redmine-3.3
 }}}
 
 3. dependencies за redmine (во случајов rmagick, test, development не ни требаат, а ќе треба да си одберете барем една база и да ја извадите од долната листа):
-{{{#!sh
+{{{
 bundle install --without=development rmagick test mysql postgresql sqlite --path vendor
 }}}
 
@@ -24,7 +24,7 @@ bundle install --without=development rmagick test mysql postgresql sqlite --path
 == Upgrade од претходна верзија
 
 По копирање на базата и подесување на config/database.yml
-{{{#!sh
+{{{
 
 cd redmine-3.3
 bundle update
@@ -43,7 +43,7 @@ bundle exec rake generate_secret_token
 
 uWSGI со rack plugin-инот без многу филозофија:
 
-{{{#!ini
+{{{
 [uwsgi]
 master    = true
 processes = 6
@@ -84,13 +84,13 @@ server {
 
 thin e http сервер (други, покомплицирани опции се mongrel, passenger итн). Се инсталира со:
 
-{{{#!sh
+{{{
 gem install --no-rdoc --no-ri thin
 }}}
 
 My custom script to run thin (redmine-3.3/run.sh; chmod +x run.sh). It'll run 4 processes on ports 3000-3003
 
-{{{#!sh
+{{{
 #! /bin/sh
 source "$HOME/.rvm/scripts/rvm"
 cd `dirname $0`
@@ -98,7 +98,7 @@ thin --tag redmine -e production -a 127.0.0.1 -p 3000 -s 4 "$@" # start/stop
 }}}
 
 I currently run redmine from @reboot in cron:
-{{{#!sh
+{{{
 bugs:~$ crontab -l
 @reboot $HOME/redmine-3.3/run.sh start
 }}}

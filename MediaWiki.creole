@@ -6,7 +6,7 @@ Some notes on MediaWiki installation. The wiki will be installed on the root url
 
 == PHP extensions ==
 These extensions are needed, and must be enabled in {{{php.ini}}}:
-{{{#!ini
+{{{
 extension=gd.so
 extension=mysql.so
 extension=zlib.so
@@ -91,7 +91,7 @@ RewriteRule ^(.*)$            mediawiki/index.php?title=$1 [NS,L,QSA]
 
 == nginx & uWSGI ==
 
-{{{#!nginx
+{{{
   # media wiki
   location /resources {
     alias /usr/share/webapps/mediawiki/resources/;
@@ -107,7 +107,7 @@ RewriteRule ^(.*)$            mediawiki/index.php?title=$1 [NS,L,QSA]
   }
 }}}
 
-{{{#!ini
+{{{
 [uwsgi]
 master = true
 socket = 127.0.0.1:3035

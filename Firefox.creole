@@ -13,7 +13,7 @@ Needed extensions:
 
 Some settings that I configure in about:config (stored in prefs.js in the profile):
 
-{{{#!javascript
+{{{
 // go to normal google search on random text in the location bar 
 // .. instead of „I feel lucky“
 user_pref("keyword.URL", "http://www.google.com/search?q=");
@@ -40,7 +40,7 @@ user_pref("browser.allTabs.previews", true);
 }}}
 
 Some additional UI customizations in chrome/userChrome.css:
-{{{#!css
+{{{
 /*
  * Do not remove the @namespace line -- it's required for correct functioning
  */
@@ -64,7 +64,7 @@ tree, tooltip, statusbar, * {
 Also configured in the UI (and stored in localstore.rdf):
 * hide the statusbar
 * hide the bookmarks toolbar
-{{{#!xml
+{{{
 <?xml version="1.0"?>
 <RDF:RDF xmlns:NC="http://home.netscape.com/NC-rdf#"
          xmlns:RDF="http://www.w3.org/1999/02/22-rdf-syntax-ns#">

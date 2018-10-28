@@ -6,7 +6,7 @@ This is a bash helper function that will ease the creation of virtual environmen
 
 The activate script is loosely based on virtualenv, but overall this is much simpler tool than virtualenv since it doesn't need to make a copy (or a link) of the python binary or of anything from ##/usr/lib/python2.6/##.
 
-{{{#!sh
+{{{
 # Create a PEP-370 Python virtual env
 function create_env () {
     ENV=`readlink -f $1` || return 1
@@ -44,7 +44,7 @@ I have this in my ##~/.bashrc##, but on Debian/Ubuntu you can put it in ##~/.bas
 The activate script also configures pip (versions 0.7 and up) to install in the virtual environment by default.
 
 Usage:
-{{{#!sh
+{{{
 damjan$ create_env xxx
 damjan$ source xxx/bin/activate
 [xxx]damjan$

@@ -4,7 +4,7 @@
 
 Прво ги mount-ираме .iso-то и USB-то
 
-{{{#!sh
+{{{
 modprobe loop
 mount -o loop $HOME/Downloads/ubuntu-9.10-desktop-i386.iso /mnt/cd
 
@@ -13,14 +13,14 @@ mount /dev/sdc1 /mnt/usb
 
 Потоа ја копираме целата содржина од .iso-то на USB-то, јас ќе употребам rsync, но и обичен cp е доволен ако пазите да го ископирате скриениот .disk директориум.
 
-{{{#!sh
+{{{
 cd /mnt/cd
 rsync -av . /mnt/usb/
 }}}
 
 Следи инсталација на boot loader-от. Бидејќи USB-то користи FAT32 фајлсистем ќе употребиме syslinux boot loader. Тоа е пандан на isolinux кој се користи за boot-абилните CD-а (името доаѓа од iso9660, тоа е фајлсистемот кој се користи за CD-а и сл).
 
-{{{#!sh
+{{{
 cd /mnt/usb/
 mv isolinux/ syslinux/
 mv syslinux/isolinux.cfg syslinux/syslinux.cfg
@@ -29,7 +29,7 @@ syslinux -d syslinux /dev/sdc1
 
 Со тоа, syslinux boot loader-от е инсталиран на првата партиција (sdc1) на USB-то. Останува само последниот чекор, а тоа е инсталирање на Master Boot Record на самото USB (а не во партицијата). За тоа ќе го искористиме стандардното MBR кое доаѓа со syslinux:
 
-{{{#!sh
+{{{
 dd if=/usr/lib/syslinux/bios/mbr.bin of=/dev/sdc
 }}}
 
@@ -46,6 +46,6 @@ dd if=/usr/lib/syslinux/bios/mbr.bin of=/dev/sdc
 
 За USBиња е препорачано да се форматираат како EXT4 без journal, со командата:
 
-{{{#!sh
+{{{
 mkfs.ext4 -O ^has_journal /dev/sdc1
 }}}
