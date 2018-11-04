@@ -16,4 +16,9 @@
 * WiPy 2.0 esp32
 
 references:
-https://github.com/gdamjan/arm-playground/
+* https://github.com/gdamjan/arm-playground/
+* http://dangerousprototypes.com/docs/Bus_Pirate_v4_design_overview
+* https://github.com/sudar/Arduino-Makefile/issues/30
+* https://github.com/TeXitoi/blue-pill-quickstart
+* https://docs.pycom.io/datasheets/development/wipy2
+* https://store.arduino.cc/arduino-micro
