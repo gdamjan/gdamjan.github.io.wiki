@@ -13,13 +13,14 @@
   * avrdude 6.4 required (`-c xplainedmini_updi -p t817`)
 * WiPy 2.0 esp32
 * Buspirate 4.0 (PIC24FJ256GB106)
-* nrf52832 bluefruit feather - cortex-m4, batt charger, usb
+* nrf52832 bluefruit feather - cortex-m4, batt charger, usb - not tested
+* nrf52832 holyiot YJ-15044 ibeacon - not tested
 
 references:
 * https://github.com/gdamjan/arm-playground/
+* https://github.com/TeXitoi/blue-pill-quickstart
 * http://dangerousprototypes.com/docs/Bus_Pirate_v4_design_overview
 * https://github.com/sudar/Arduino-Makefile/issues/30
-* https://github.com/TeXitoi/blue-pill-quickstart
 * https://docs.pycom.io/datasheets/development/wipy2
 * https://store.arduino.cc/arduino-micro
 
