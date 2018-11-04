@@ -23,6 +23,8 @@ references:
 * https://github.com/sudar/Arduino-Makefile/issues/30
 * https://docs.pycom.io/datasheets/development/wipy2
 * https://store.arduino.cc/arduino-micro
+* https://github.com/classycodeoss/nrf52-ibeacon
+
 
 intereseting projects:
 * https://github.com/libopencm3/libopencm3
