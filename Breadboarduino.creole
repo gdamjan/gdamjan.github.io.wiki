@@ -1,3 +1,5 @@
+this is the idea for a do-it-yourself arduino course
+
 BreadBoarduino BOM:
 * BreadBoard
 * ATmega328pu DIP
