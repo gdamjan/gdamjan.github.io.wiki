@@ -1,6 +1,6 @@
 = How to update T450s bios on UEFI boot
 
-* [[http://support.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-t-series-laptops/thinkpad-t450s|get]] the cd iso image (ex. jbuj55wd.iso)
+* [[get|http://support.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-t-series-laptops/thinkpad-t450s]] the cd iso image (ex. jbuj55wd.iso)
 * geteltorito.pl -o jbuj55wd.img jbuj55wd.iso
 * sudo mount -o loop,offset=$((32*512)) jbuj55wd.img /mnt
 * sudo cp -r /mnt/Flash/* /boot/Flash/
