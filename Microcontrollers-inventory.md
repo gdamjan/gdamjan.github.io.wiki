@@ -5,8 +5,6 @@
   * gcc, rust
 * arm-link ob v4.3 (segger jlink clone)
   * openocd (`-f interface/jlink.cfg -c "transport select swd"`)
-* Buspirate 4.0 (PIC24FJ256GB106)
-* nrf52832 bluefruit feather - cortex-m4, batt charger, usb
 * ATMEGA32U4 Mini BS Micro
   * arduino leonardo compatible
   * `import serial; ser = serial.Serial('/dev/ttyACM0', 1200); ser.setDTR(0); ser.close()`
@@ -14,6 +12,8 @@
 * atmel attiny817-xmini - dev board
   * avrdude 6.4 required (`-c xplainedmini_updi -p t817`)
 * WiPy 2.0 esp32
+* Buspirate 4.0 (PIC24FJ256GB106)
+* nrf52832 bluefruit feather - cortex-m4, batt charger, usb
 
 references:
 * https://github.com/gdamjan/arm-playground/
@@ -22,3 +22,8 @@ references:
 * https://github.com/TeXitoi/blue-pill-quickstart
 * https://docs.pycom.io/datasheets/development/wipy2
 * https://store.arduino.cc/arduino-micro
+
+intereseting projects:
+* https://github.com/libopencm3/libopencm3
+* https://github.com/blacksphere/blackmagic
+* https://platformio.org/platformio-ide
