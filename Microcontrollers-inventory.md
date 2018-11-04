@@ -1,0 +1,19 @@
+* stm32f103 bluepill - cortex-m3, usb
+  * gcc, rust supported
+* stellaris launchpad lm4f120xl - dev board
+  * openocd (`-f ek-lm4f232`)
+  * gcc, rust
+* arm-link ob v4.3 (segger jlink clone)
+  * openocd (`-f interface/jlink.cfg -c "transport select swd"`)
+* Buspirate 4.0 (PIC24FJ256GB106)
+* nrf52832 bluefruit feather - cortex-m4, batt charger, usb
+* ATMEGA32U4 Mini BS Micro
+  * arduino leonardo compatible
+  * `import serial; ser = serial.Serial('/dev/ttyACM0', 1200); ser.setDTR(0); ser.close()`
+  * `avrdude -patmega32u4 -cavr109 -v -P/dev/ttyACM0 -b57600`
+* atmel attiny817-xmini - dev board
+  * avrdude 6.4 required (`-c xplainedmini_updi -p t817`)
+* WiPy 2.0 esp32
+
+references:
+https://github.com/gdamjan/arm-playground/
