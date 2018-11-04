@@ -4,7 +4,7 @@
 * http://en.wikipedia.org/wiki/Digital_signature
 * http://www.openoces.org/
 * http://ca.kibs.com.mk/
-* [[http://www.developer.com/java/web/article.php/3288571/Problems-with-Digital-Signing-of-Documents-in-Web-based-Systems.htm|Problems with Digital Signing of Documents in Web-based Systems]]
+* [[Problems with Digital Signing of Documents in Web-based Systems|http://www.developer.com/java/web/article.php/3288571/Problems-with-Digital-Signing-of-Documents-in-Web-based-Systems.htm]]
 
 Идеално… приватен клуч се генерира на хадверски уред (БСЕП). Од клучот се генерира CSR (Certificate Signing Request), кој го потпишува некоја институција (CA). Со тоа се добива сертификат кој се инсталира во browser или друг програм.
 
