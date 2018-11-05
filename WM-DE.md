@@ -25,3 +25,9 @@ Apps:
 * Transmission
 * Cantata
 * Dolphin
+
+Wayland:
+* https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots
+* [way cooler](https://github.com/way-cooler) - rust compositor and tools, lua, dbus
+* [polybar](https://polybar.github.io/) - status bar
+* [mako](https://github.com/emersion/mako) - notifications
