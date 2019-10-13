@@ -14,7 +14,7 @@
 * WiPy 2.0 esp32
 * Buspirate 4.0 (PIC24FJ256GB106)
 * nrf52832 bluefruit feather - cortex-m4, batt charger, usb - not tested
-* nrf52832 holyiot YJ-15044 ibeacon - not tested
+* nrf52832 holyiot YJ-16032 ibeacon - not tested
 
 references:
 * https://github.com/gdamjan/arm-playground/
