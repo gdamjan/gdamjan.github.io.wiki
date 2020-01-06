@@ -16,6 +16,7 @@
 * nrf52832 bluefruit feather - cortex-m4, batt charger, usb - not tested
 * nrf52832 holyiot [YJ-16032](http://www.holyiot.com/tp/2019042810003248032.pdf) ibeacon - not tested
 * ulx3s fpga+esp32 https://radiona.org/ulx3s/
+* [STM32G0316-DISCO](https://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/mcu-mpu-eval-tools/stm32-mcu-mpu-eval-tools/stm32-discovery-kits/stm32g0316-disco.html)
 
 references:
 * https://github.com/gdamjan/arm-playground/
