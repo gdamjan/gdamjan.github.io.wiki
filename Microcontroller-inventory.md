@@ -1,0 +1,53 @@
+| board | mcu | arch | freq | sram | flash | usb | flashing | gcc | rust | arduino | gdb |
+| ----- | --- | :--: | ---: | ---: | ----: | :-: | -------- | :-: | :--: | :-----: | :-: |
+| stm32g0316-disco | stm32g031j6 | m0 | 64M | 8k | 32k | ✗ | stlink/cargo-flash | ✓ | ✓ | ✗ |
+| Bluepill | stm32f103c8 | m3 | 72M | 20k | 128k | native | swd/dfu | ✓ | ✓ | ? | ✓ |
+| stellaris lm4f120xl| LM4F120H5QR | m4f | 80M | 32k | 256k | native | icdi[7] | ✓ | ✓ | ? | ✓ |
+| bluefruit feather | nrf52832 | m4f | 64M | 64k | 512K | serial | swd/bootloader[6] | ✓ | ✓ | ✓ | ? |
+| holyiot ibeacon YJ-16032 | nrf52832 | m4f | 64M | 64k | 512K | ✗ | swd | ✓ | ✓ | ✗ | ? |
+| Mini BS Micro | atmega32u4 | avr | 16M | 2.5k | 32k | native | icsp/bootloader[1] | ✓ | ✗ | ✓ | ? |
+| tiny817 xplained | ATtiny817 | avr | 20M | 512 | 8k | ✗ | medbg→updi[2] | ✓ | ✗ | ✗ | ? |
+| WiPy 2.0 | esp32 | xtensa lx6 | 160M | 512k | 4m | ✗ | bootloader[5] | ✓ | ✗ | ? | ? |
+| D1 mini | esp8266ex | xtensa | 80M | 50k | 4m | serial | bootloader[5] | ✓ | ✗ | ? | ? |
+| Buspirate 4.0 | pic24fj256gb106 | pic24 | 32M | 16k | 256k | native | bootloader[4] | ✓ | ✗ | ✗ | ? |
+| teensy 3.2 | mk20dx256vlh7 | m4 | 72M | 64k | 256k | native | bootloader[3] | ✓ | ? | ? | ? |
+| teensy 4.0 | iMXRT1062 | m7 | 600M | 1M | 2M | 2x | bootloader[3] | ✓ | ? | ? | ? |
+
+Other stuff:
+
+| Device | more info |
+| ------ | --------- |
+| ulx3s fpga+esp32 | https://radiona.org/ulx3s/ |
+| arm-link ob v4.3 (segger jlink clone) | openocd (`-f interface/jlink.cfg -c "transport select swd"`) |
+| 0.91" oled x2 | https://github.com/olikraus/u8g2 |
+
+[1]
+* arduino leonardo compatible (no `LED_BUILTIN`)
+* `import serial; ser = serial.Serial('/dev/ttyACM0', 1200); ser.setDTR(0); ser.close()`
+* `avrdude -patmega32u4 -cavr109 -v -P/dev/ttyACM0 -b57600`
+
+[2] avrdude 6.4 required (`-c xplainedmini_updi -p t817`)  
+[3] [teensy-loader](https://www.pjrc.com/teensy/loader.html)  
+[4] [pirate-loader](https://github.com/DangerousPrototypes/Bus_Pirate/tree/master/BPv4-bootloader/pirate-loader)  
+[5] [esptool](https://github.com/espressif/esptool)  
+[6] [adafruit-nrfutil](https://github.com/adafruit/Adafruit_nRF52_nrfutil)  
+[7] `openocd -f ek-lm4f232`  
+
+references:
+* https://github.com/gdamjan/arm-playground/
+* https://github.com/gdamjan/stm32g0-disco-rs
+* https://github.com/libopencm3/libopencm3-miniblink
+* https://github.com/TeXitoi/blue-pill-quickstart
+* http://dangerousprototypes.com/docs/Bus_Pirate_v4_design_overview
+* https://github.com/sudar/Arduino-Makefile/issues/30
+* https://docs.pycom.io/datasheets/development/wipy2
+* https://store.arduino.cc/arduino-micro
+* https://github.com/classycodeoss/nrf52-ibeacon
+
+
+interesting projects:
+* https://github.com/libopencm3/libopencm3
+* https://github.com/blacksphere/blackmagic
+* https://platformio.org/platformio-ide
+* https://github.com/texane/stlink
+* https://github.com/probe-rs/probe-rs
