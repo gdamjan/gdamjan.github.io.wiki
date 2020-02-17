@@ -37,7 +37,6 @@ references:
 * https://github.com/gdamjan/arm-playground/
 * https://github.com/gdamjan/stm32g0-disco-rs
 * https://github.com/libopencm3/libopencm3-miniblink
-* https://github.com/Serasidis/STM32_HID_Bootloader
 * https://github.com/TeXitoi/blue-pill-quickstart
 * http://dangerousprototypes.com/docs/Bus_Pirate_v4_design_overview
 * https://github.com/sudar/Arduino-Makefile/issues/30
@@ -45,6 +44,11 @@ references:
 * https://store.arduino.cc/arduino-micro
 * https://github.com/classycodeoss/nrf52-ibeacon
 
+stm321xx bootloaders:
+* https://github.com/Serasidis/STM32_HID_Bootloader
+* https://github.com/devanlai/dapboot
+* https://github.com/libopencm3/libopencm3-examples/tree/master/examples/stm32/f1/other/usb_dfu
+* https://github.com/blacksphere/blackmagic/blob/master/src/platforms/stm32/dfu_f1.c
 
 interesting projects:
 * https://github.com/libopencm3/libopencm3
@@ -52,3 +56,4 @@ interesting projects:
 * https://platformio.org/platformio-ide
 * https://github.com/texane/stlink
 * https://github.com/probe-rs/probe-rs
+* https://github.com/gdamjan/i2c-star
