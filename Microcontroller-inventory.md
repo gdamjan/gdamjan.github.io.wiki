@@ -1,11 +1,11 @@
 | board | mcu | arch | freq | sram | flash | usb | flashing | gcc | rust | arduino | gdb |
 | ----- | --- | :--: | ---: | ---: | ----: | :-: | -------- | :-: | :--: | :-----: | :-: |
-| stm32g0316-disco | stm32g031j6 | m0 | 64M | 8k | 32k | ✗ | stlink/cargo-flash | ✓ | ✓ | ✗ |
-| Bluepill | stm32f103c8 | m3 | 72M | 20k | 128k | native | swd/dfu | ✓ | ✓ | ? | ✓ |
+| stm32g0316-disco | stm32g031j6 | m0 | 64M | 8k | 32k | ✗ | stlink/cargo-flash | ✓ | ✓ | ✗ | ✓ |
+| Bluepill | stm32f103c8 | m3 | 72M | 20k | 128k | native | swd/dfu | ✓ | ✓ | ? | ? |
 | stellaris lm4f120xl| LM4F120H5QR | m4f | 80M | 32k | 256k | native | icdi[7] | ✓ | ✓ | ? | ✓ |
 | bluefruit feather | nrf52832 | m4f | 64M | 64k | 512K | serial | swd/bootloader[6] | ✓ | ✓ | ✓ | ? |
 | holyiot ibeacon YJ-16032 | nrf52832 | m4f | 64M | 64k | 512K | ✗ | swd | ✓ | ✓ | ✗ | ? |
-| Mini BS Micro | atmega32u4 | avr | 16M | 2.5k | 32k | native | icsp/bootloader[1] | ✓ | ✗ | ✓ | ? |
+| Mini BS Micro | ATmega32u4 | avr | 16M | 2.5k | 32k | native | icsp/bootloader[1] | ✓ | ✗ | ✓ | ? |
 | tiny817 xplained | ATtiny817 | avr | 20M | 512 | 8k | ✗ | medbg→updi[2] | ✓ | ✗ | ✗ | ? |
 | WiPy 2.0 | esp32 | xtensa lx6 | 160M | 512k | 4m | ✗ | bootloader[5] | ✓ | ✗ | ? | ? |
 | D1 mini | esp8266ex | xtensa | 80M | 50k | 4m | serial | bootloader[5] | ✓ | ✗ | ? | ? |
@@ -19,7 +19,7 @@ Other stuff:
 | ------ | --------- |
 | ulx3s fpga+esp32 | https://radiona.org/ulx3s/ |
 | arm-link ob v4.3 (segger jlink clone) | openocd (`-f interface/jlink.cfg -c "transport select swd"`) |
-| 0.91" oled x2 | https://github.com/olikraus/u8g2 |
+| 0.91" oled (x2) | https://github.com/olikraus/u8g2 |
 
 [1]
 * arduino leonardo compatible (no `LED_BUILTIN`)
@@ -37,6 +37,7 @@ references:
 * https://github.com/gdamjan/arm-playground/
 * https://github.com/gdamjan/stm32g0-disco-rs
 * https://github.com/libopencm3/libopencm3-miniblink
+* https://github.com/Serasidis/STM32_HID_Bootloader
 * https://github.com/TeXitoi/blue-pill-quickstart
 * http://dangerousprototypes.com/docs/Bus_Pirate_v4_design_overview
 * https://github.com/sudar/Arduino-Makefile/issues/30
