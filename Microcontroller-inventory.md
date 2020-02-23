@@ -2,7 +2,7 @@
 | ----- | --- | :--: | ---: | ---: | ----: | :-: | -------- | :-: | :--: | :-----: | :-: |
 | stm32g0316-disco | stm32g031j6 | m0 | 64M | 8k | 32k | debugger | stlink/cargo-flash | ✓ | ✓ | ✗ | ✓ |
 | Bluepill | stm32f103c8 | m3 | 72M | 20k | 128k | native | swd/dfu | ✓ | ✓ | ? | ? |
-| Blackpill | stm32f411ceu6 | m4f | 100M | 128k | 512k | TBD… |
+| Blackpill | stm32f411ce | m4f | 100M | 128k | 512k | TBD… |
 | stellaris lm4f120xl| LM4F120H5QR | m4f | 80M | 32k | 256k | native | icdi[7] | ✓ | ✓ | ? | ✓ |
 | bluefruit feather | nrf52832 | m4f | 64M | 64k | 512K | serial | swd/bootloader[6] | ✓ | ✓ | ✓ | ? |
 | holyiot ibeacon YJ-16032 | nrf52832 | m4f | 64M | 64k | 512K | ✗ | swd | ✓ | ✓ | ✗ | ? |
