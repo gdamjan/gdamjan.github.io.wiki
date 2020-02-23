@@ -19,7 +19,7 @@ Other stuff:
 | ------ | --------- |
 | ulx3s fpga+esp32 | https://radiona.org/ulx3s/ |
 | arm-link ob v4.3 (segger jlink clone) | openocd (`-f interface/jlink.cfg -c "transport select swd"`) |
-| 0.91" oled (x2) | https://github.com/olikraus/u8g2 |
+| 0.91" oled (x2) | SSD1306 128X32 I²C https://github.com/olikraus/u8g2 |
 
 [1]
 * arduino leonardo compatible (no `LED_BUILTIN`)
