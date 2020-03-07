@@ -44,6 +44,7 @@ references:
 * https://docs.pycom.io/datasheets/development/wipy2
 * https://store.arduino.cc/arduino-micro
 * https://github.com/classycodeoss/nrf52-ibeacon
+* https://github.com/devanlai/dap42
 
 stm321xx bootloaders:
 * https://github.com/Serasidis/STM32_HID_Bootloader
