@@ -13,6 +13,8 @@
 | Buspirate 4.0 | pic24fj256gb106 | pic24 | 32M | 16k | 256k | native | bootloader[4] | ✓ | ✗ | ✗ | ? |
 | teensy 3.2 | mk20dx256vlh7 | m4 | 72M | 64k | 256k | native | bootloader[3] | ✓ | ? | ? | ? |
 | teensy 4.0 | iMXRT1062 | m7 | 600M | 1M | 2M | 2x | bootloader[3] | ✓ | ? | ? | ? |
+| usb-c-pill | stm32F411ceu6 | m4 | 100M | 128k | 512k | type-c | dfu | ✓ | ✓ | ? | ✓ |
+| usb-c-pill | stm32F401ceu6 | m4 | 84M | 96k | 512k | type-c | dfu | ✓ | ✓ | ? | ✓ |
 
 Other stuff:
 
@@ -45,6 +47,8 @@ references:
 * https://store.arduino.cc/arduino-micro
 * https://github.com/classycodeoss/nrf52-ibeacon
 * https://github.com/devanlai/dap42
+* https://therealprof.github.io/blog/usb-c-pill-part1/
+* http://savannah.nongnu.org/patch/?9543 (Add avrxmega3 devices)
 
 stm321xx bootloaders:
 * https://github.com/Serasidis/STM32_HID_Bootloader
