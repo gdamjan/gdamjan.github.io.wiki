@@ -21,3 +21,4 @@ Miscelaneous:
 
 TBD:
 * BeQuiet Darck Rock Slim cpu cooler
+* APU or silent, fanless GPU
