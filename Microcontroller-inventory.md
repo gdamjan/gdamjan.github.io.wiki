@@ -23,6 +23,9 @@ Other stuff:
 | ulx3s fpga+esp32 | https://radiona.org/ulx3s/ |
 | arm-link ob v4.3 (segger jlink clone) | openocd (`-f interface/jlink.cfg -c "transport select swd"`) |
 | 0.91" oled (x2) | SSD1306 128X32 I²C https://github.com/olikraus/u8g2 |
+| Electrolama zzh | CC2652R Stick - [Thread, Zigbee, Bluetooth 5 Low Energy, IEEE 802.15.4g, IPv6-enabled smart objects (6LoWPAN) and proprietary systems](https://electrolama.com/projects/zig-a-zig-ah/) |
+| eON-INDOOR_CLIMATE_SENSOR_290-EFEKTALAB | [Wireless mini weather station + 2.9-inch e-paper](https://www.tindie.com/products/diyberk/wireless-mini-weather-station-29-inch-e-paper/) |
+
 
 [1]
 * arduino leonardo compatible (no `LED_BUILTIN`)
