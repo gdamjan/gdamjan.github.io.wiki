@@ -1,5 +1,5 @@
 | board | mcu | arch | freq | sram | flash | usb | wifi | flashing | gcc | rust | arduino | gdb |
-| ----- | --- | :--: | ---: | ---: | ----: | :-: | -------- | :-: | :--: | :-----: | :-: |
+| ----- | --- | :--: | ---: | ---: | ----: | :-: | :-:  | -------- | :-: | :--: | :-----: | :-: |
 | stm32g0316-disco | stm32g031j6 | m0 | 64M | 8k | 32k | debugger | ✗ | stlink/cargo-flash | ✓ | ✓ | ✗ | ✓ |
 | Bluepill | stm32f103c8 | m3 | 72M | 20k | 128k | native | ✗ | swd/dfu | ✓ | ✓ | ? | ? |
 | Blackpill | stm32f411ce | m4f | 100M | 128k | 512k | TBD… | ✗ |
