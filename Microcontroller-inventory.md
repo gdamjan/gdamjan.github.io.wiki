@@ -14,6 +14,7 @@
 | teensy 3.2 | mk20dx256vlh7 | m4 | 72M | 64k | 256k | native | ✗ | bootloader[3] | ✓ | ? | ? | ? |
 | usb-c-pill | stm32F411ceu6 | m4 | 100M | 128k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
 | usb-c-pill | stm32F401ceu6 | m4 | 84M | 96k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
+| [nrf5340-dk](https://www.nordicsemi.com/Products/Development-hardware/nrf5340-dk) | nRF5340 | 2x M33 | 128M | 512k | 1M | native | ✗ | ? | ✓ | ✓ | ? | ? | 
 
 Other stuff:
 
