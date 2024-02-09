@@ -1,20 +1,20 @@
-| board | mcu | arch | freq | sram | flash | usb | wifi | flashing | gcc | rust | arduino | gdb |
+| board | mcu | arch | MHz | sram | flash | usb | wifi | flashing | gcc | rust | arduino | gdb |
 | ----- | --- | :--: | ---: | ---: | ----: | :-: | :-:  | -------- | :-: | :--: | :-----: | :-: |
-| stm32g0316-disco | stm32g031j6 | m0 | 64M | 8k | 32k | debugger | ✗ | stlink/cargo-flash | ✓ | ✓ | ✗ | ✓ |
-| Bluepill | stm32f103c8 | m3 | 72M | 20k | 128k | native | ✗ | swd/dfu | ✓ | ✓ | ? | ? |
-| Blackpill | stm32f411ce | m4f | 100M | 128k | 512k | TBD… | ✗ |
-| stellaris lm4f120xl| LM4F120H5QR | m4f | 80M | 32k | 256k | native | ✗ | icdi[7] | ✓ | ✓ | ? | ✓ |
-| bluefruit feather | nrf52832 | m4f | 64M | 64k | 512K | serial | ✗ | swd/bootloader[6] | ✓ | ✓ | ✓ | ? |
-| holyiot ibeacon YJ-16032 | nrf52832 | m4f | 64M | 64k | 512K | ✗ | ✗ | swd | ✓ | ✓ | ✗ | ? |
-| Mini BS Micro | ATmega32u4 | avr | 16M | 2.5k | 32k | native | ✗ | icsp/bootloader[1] | ✓ | ✗ | ✓ | ? |
-| tiny817 xplained | ATtiny817 | avr | 20M | 512 | 8k | debugger | ✗ | medbg→updi[2] | ✓ | ✗ | ✗ | ? |
-| WiPy 2.0 | esp32 | xtensa lx6 | 160M | 512k | 4m | ✗ | ✓ | bootloader[5] | ✓ | ✗ | ? | ? |
-| D1 mini | esp8266ex | xtensa | 80M | 50k | 4m | serial | ✓ | bootloader[5] | ✓ | ✗ | ? | ? |
-| Buspirate 4.0 | pic24fj256gb106 | pic24 | 32M | 16k | 256k | native | ✗ | bootloader[4] | ✓ | ✗ | ✗ | ? |
-| teensy 3.2 | mk20dx256vlh7 | m4 | 72M | 64k | 256k | native | ✗ | bootloader[3] | ✓ | ? | ? | ? |
-| usb-c-pill | stm32F411ceu6 | m4 | 100M | 128k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
-| usb-c-pill | stm32F401ceu6 | m4 | 84M | 96k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
-| [nrf5340-dk](https://www.nordicsemi.com/Products/Development-hardware/nrf5340-dk) | nRF5340 | 2x M33 | 128M | 512k | 1M | native | ✗ | ? | ✓ | ✓ | ? | ? | 
+| stm32g0316-disco | stm32g031j6 | m0 | 64 | 8k | 32k | debugger | ✗ | stlink/cargo-flash | ✓ | ✓ | ✗ | ✓ |
+| Bluepill | stm32f103c8 | m3 | 72 | 20k | 128k | native | ✗ | swd/dfu | ✓ | ✓ | ? | ? |
+| Blackpill | stm32f411ce | m4f | 100 | 128k | 512k | TBD… | ✗ |
+| stellaris lm4f120xl| LM4F120H5QR | m4f | 80 | 32k | 256k | native | ✗ | icdi[7] | ✓ | ✓ | ? | ✓ |
+| bluefruit feather | nrf52832 | m4f | 64 | 64k | 512K | serial | ✗ | swd/bootloader[6] | ✓ | ✓ | ✓ | ? |
+| holyiot ibeacon YJ-16032 | nrf52832 | m4f | 64 | 64k | 512K | ✗ | ✗ | swd | ✓ | ✓ | ✗ | ? |
+| Mini BS Micro | ATmega32u4 | avr | 16 | 2.5k | 32k | native | ✗ | icsp/bootloader[1] | ✓ | ✗ | ✓ | ? |
+| tiny817 xplained | ATtiny817 | avr | 20 | 512 | 8k | debugger | ✗ | medbg→updi[2] | ✓ | ✗ | ✗ | ? |
+| WiPy 2.0 | esp32 | xtensa lx6 | 160 | 512k | 4m | ✗ | ✓ | bootloader[5] | ✓ | ✗ | ? | ? |
+| D1 mini | esp8266ex | xtensa | 80 | 50k | 4m | serial | ✓ | bootloader[5] | ✓ | ✗ | ? | ? |
+| Buspirate 4.0 | pic24fj256gb106 | pic24 | 32 | 16k | 256k | native | ✗ | bootloader[4] | ✓ | ✗ | ✗ | ? |
+| teensy 3.2 | mk20dx256vlh7 | m4 | 72 | 64k | 256k | native | ✗ | bootloader[3] | ✓ | ? | ? | ? |
+| usb-c-pill | stm32F411ceu6 | m4 | 100 | 128k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
+| usb-c-pill | stm32F401ceu6 | m4 | 84 | 96k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
+| [nrf5340-dk](https://www.nordicsemi.com/Products/Development-hardware/nrf5340-dk) | nRF5340 | 2x M33 | 128 | 512k | 1M | native | ✗ | ? | ✓ | ✓ | ? | ? | 
 
 Other stuff:
 
