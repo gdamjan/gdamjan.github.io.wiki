@@ -11,7 +11,7 @@
 | WiPy 2.0 | esp32 | xtensa lx6 | 160 | 512k | 4m | ✗ | ✓ | bootloader[5] | ✓ | ✗ | ? | ? |
 | D1 mini | esp8266ex | xtensa | 80 | 50k | 4m | serial | ✓ | bootloader[5] | ✓ | ✗ | ? | ? |
 | Buspirate 4.0 | pic24fj256gb106 | pic24 | 32 | 16k | 256k | native | ✗ | bootloader[4] | ✓ | ✗ | ✗ | ? |
-| teensy 3.2 | mk20dx256vlh7 | m4 | 72 | 64k | 256k | native | ✗ | bootloader[3] | ✓ | ? | ? | ? |
+| [teensy 3.2](https://www.pjrc.com/store/teensy32.html) | mk20dx256vlh7 | m4 | 72 | 64k | 256k | native | ✗ | bootloader[3] | ✓ | ? | ? | ? |
 | usb-c-pill | stm32F411ceu6 | m4 | 100 | 128k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
 | usb-c-pill | stm32F401ceu6 | m4 | 84 | 96k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
 | [nrf5340-dk](https://www.nordicsemi.com/Products/Development-hardware/nrf5340-dk) | nRF5340 | 2x M33 | 128 | 512k | 1M | native | ✗ | ? | ✓ | ✓ | ? | ? | 
