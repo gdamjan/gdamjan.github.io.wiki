@@ -17,6 +17,7 @@
 | [nrf5340-dk](https://www.nordicsemi.com/Products/Development-hardware/nrf5340-dk) | nRF5340 | 2x M33 | 128 | 512k | 1M | native | ✗ | ? | ✓ | ✓ | ? | ? | 
 | ESP32-C3 Dual USB | esp32-c3 | risc-v | 160 | 400k | 4M | 2x type-c | ✓ | - | ✓ | ✓ | ✓ | ✓ |
 | ESP32-S3 N16R8 | esp32-s3 | xtensa | 240 | 8M | 16M | 2x type-c | ✓ | - | ✓ | ✓ | ✓ | ✓ |
+| ESP32-C6 LCD | esp32-c6 | risc-v | 160 | 512k | 4M | 1x type-c | ✓ | - | ✓ | ✓ | ✓ | ✓ |
 
 Other stuff:
 
