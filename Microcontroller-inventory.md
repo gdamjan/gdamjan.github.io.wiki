@@ -15,7 +15,7 @@
 | usb-c-pill | stm32F411ceu6 | m4 | 100 | 128k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
 | usb-c-pill | stm32F401ceu6 | m4 | 84 | 96k | 512k | type-c | ✗ | dfu | ✓ | ✓ | ? | ✓ |
 | [nrf5340-dk](https://www.nordicsemi.com/Products/Development-hardware/nrf5340-dk) | nRF5340 | 2x M33 | 128 | 512k | 1M | native | ✗ | ? | ✓ | ✓ | ? | ? | 
-| ESP32-C3 Dual USB | esp32-c3 | risc-v | 160 | 400k | 4M | 2x type-c | ✓ | - | ✓ | ✓ | ✓ | ✓ |
+| [ESP32-C3 Dual USB](https://www.studiopieters.nl/ai-c3-pinout/) | esp32-c3 | risc-v | 160 | 400k | 4M | 2x type-c | ✓ | - | ✓ | ✓ | ✓ | ✓ |
 | ESP32-S3 N16R8 | esp32-s3 | xtensa | 240 | 8M | 16M | 2x type-c | ✓ | - | ✓ | ✓ | ✓ | ✓ |
 | [ESP32-C6 LCD](https://lafvin-esp32-c6-147lcd.readthedocs.io/en/latest/) | esp32-c6 | risc-v | 160 | 512k | 4M | 1x type-c | ✓ | - | ✓ | ✓ | ✓ | ✓ |
 
